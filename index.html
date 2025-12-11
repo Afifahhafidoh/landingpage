@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+
+  <!-- HEADER -->
+<header class="w-full shadow-sm">
+  <div class="container mx-auto flex items-center justify-between py-4 px-6 bg-gray-100 mt-4">
+    
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+        <img src="https://logodix.com/logo/2156976.jpg" class="w-8 h-8 rounded">
+        <h1 class="font-semibold text-xl">IBTE</h1>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="hidden md:flex gap-8 text-gray-700">
+        <a href="#" class="hover:text-gray-500">Home</a>
+        <a href="#" class="hover:text-gray-500">About Us</a>
+        <a href="#" class="hover:text-gray-500">Study With IBTE</a>
+        <a href="#" class="hover:text-gray-500">FAQ</a>
+        <a href="#" class="hover:text-gray-500">News</a>
+        <a href="#" class="hover:text-gray-500">Contact Us</a>
+        </nav>
+
+        <div class="hidden md:flex gap-8 text-gray-700 items-center">
+        <a href="#" class="hover:text-gray-500">Student Portal</a>
+        <button class="hidden md:block bg-black hover:bg-gray-700 text-white px-4 py-2 rounded-md cursor-pointer">
+        Apply
+        </button>
+        </div>
+
+        <!-- Mobile Menu Icon -->
+        <div class="md:hidden">
+        <button id="menuBtn">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+        </button>
+        <div id="mobileMenu" class="hidden flex flex-col gap-4 text-gray-700 px-6 pb-4 md:hidden bg-gray-100">
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Study With IBTE</a>
+            <a href="#">FAQ</a>
+            <a href="#">News</a>
+            <a href="#">Contact Us</a>
+            <a href="#" class="mt-2">Student Portal</a>
+        <button class="bg-black text-white px-4 py-2 rounded-md w-max">Apply</button>
+    </div>
+            </div>
+    </div>
+</header>
+
+    <main>
+        <section class="w-full flex justify-center mt-6">
+        <div class="container relative w-full">
+
+            <!-- Gambar -->
+            <img 
+            src="https://tse3.mm.bing.net/th/id/OIP.Uk07nJgUerN6FXGUzVsn3wHaEA?pid=Api&P=0&h=180"
+            class="w-full h-[300px] md:h-[430px] object-cover rounded-2xl"
+            />
+
+            <!-- Overlay gradient (ungu) -->
+            <div class="absolute inset-0 bg-gradient-to-r from-indigo-800/90 via-indigo-600/70 to-transparent rounded-2xl"></div>
+
+            <!-- Text di atas gambar -->
+            <div class="absolute top-0 left-0 h-full flex flex-col justify-center px-6 md:px-10 text-white max-w-lg">
+
+            <p class="text-sm opacity-80 ">
+                Home / Study With IBTE
+            </p>
+
+            <h1 class="text-lg md:text-2xl font-bold leading-tight mt-3">
+                Empowering Education<br>
+                For All: Making Learning<br>
+                Accessible And Affordable
+            </h1>
+
+            <p class="text-sm md:text-base mt-2 md:mt-4 opacity-90">
+                Uncover the workings and advantages of the education system, explore
+                local and international study options, and discover the application process.
+            </p>
+
+            <button class="mt-6 bg-white text-indigo-700 px-6 py-2 rounded-md font-semibold w-fit hover:bg-blue-600 hover:text-white cursor-pointer">
+                Learn More
+            </button>
+            </div>
+
+        </div>
+        </section>
+
+    </main>
+
+    
+    <!-- SECTION QUICK LINKS -->
+  <section class="container mx-auto px-4">
+    <h1 class="text-3xl font-bold text-center mt-12 mb-2">Quick links</h1>
+    <p class="text-center text-gray-600 mb-10">
+      Easily access important pages, resources, and services all in one place.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- Programs -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+        <h2 class="font-semibold text-lg">Programs</h2>
+        <p class="text-sm mt-2 text-black">
+          Discover a wide range of educational offerings tailored to your goals and potential
+        </p>
+        <button class="mt-4 text-sm text-black font-semibold">Learn More</button>
+      </div>
+
+      <!-- Admission -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+        <h2 class="font-semibold text-lg">Admission</h2>
+        <p class="text-sm mt-2 text-black">
+          Simplify your journey with our seamless and supportive admissions process
+        </p>
+        <button class="mt-4 text-sm text-black font-semibold">Learn More</button>
+      </div>
+
+      <!-- Tuition fees -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+        <h2 class="font-semibold text-lg">Tuition fees</h2>
+        <p class="text-sm mt-2 text-black">
+          Access quality education at affordable tuition rates.
+        </p>
+        <button class="mt-4 text-sm text-black font-semibold">Learn More</button>
+      </div>
+
+      <!-- Visas -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+        <h2 class="font-semibold text-lg">Visas</h2>
+        <p class="text-sm mt-2 text-black">
+          Navigate the visa process with our expert guidance and support.
+        </p>
+        <button class="mt-4 text-sm text-black font-semibold">Learn More</button>
+      </div>
+
+      <!-- Study path -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+        <h2 class="font-semibold text-lg">Study path</h2>
+        <p class="text-sm mt-2 text-black">
+          Customize your path to success with flexible and personalized study options.
+        </p>
+        <button class="mt-4 text-sm text-black font-semibold">Learn More</button>
+      </div>
+
+      <!-- Academic calendar -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+        <h2 class="font-semibold text-lg">Academic calendar</h2>
+        <p class="text-sm mt-2 text-black">
+          Stay organized and plan ahead with our comprehensive academic calendar.
+        </p>
+        <button class="mt-4 text-sm text-black font-semibold">Learn More</button>
+      </div>
+
+      <!-- Student life -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+        <h2 class="font-semibold text-lg">Student life</h2>
+        <p class="text-sm mt-2 text-gray-600">
+          Engage, grow, and connect through a vibrant student experience.
+        </p>
+        <button class="mt-4 text-sm text-gray-700 font-semibold">Learn More</button>
+      </div>
+
+      <!-- IBTE campus -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+        <h2 class="font-semibold text-lg">IBTE onsite and online campus</h2>
+        <p class="text-sm mt-2 text-gray-600">
+          Experience a dynamic and inclusive campus environment equipped with modern facilities.
+        </p>
+        <button class="mt-4 text-sm text-gray-700 font-semibold">Learn More</button>
+      </div>
+
+      <!-- International students -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+        <h2 class="font-semibold text-lg">International students</h2>
+        <p class="text-sm mt-2 text-gray-600">
+          Thrive in a global community with tailored support for your success.
+        </p>
+        <button class="mt-4 text-sm text-gray-700 font-semibold">Learn More</button>
+      </div>
+
+      <!-- Not Sure -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+        <h2 class="font-semibold text-lg">Not Sure where to start?</h2>
+        <p class="text-sm mt-2 text-gray-600">
+          We’re here to help. Our team will answer your questions and advise on the right student path for you.
+        </p>
+        <button class="mt-4 text-sm text-gray-700 font-semibold">Learn More</button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Under -->
+  <section class="container mx-auto px-4 py-16">
+
+  <div class="grid md:grid-cols-2 gap-10 mb-8 mt-8">
+    <h2 class="text-4xl font-bold mb-4">Understanding Education Systems</h2>
+
+    <p class="text-gray-700 leading-relaxed">
+      Understanding difference educational system is vital before a playing to our institution, 
+      as many perspektif student have studied difference curricula. it is recommended to explore 
+      the distinctions between education system based on your chosen path and program. this will 
+      and hands your understanding of the system your applying for and suggest the unique benefits 
+      IBTE can provide. Gain veluable insights into each section by delving deeper below. <br>
+      Understanding difference educational system is vital before a playing to our institution, 
+      as many perspektif student have studied difference curricula. it is recommended to explore 
+      the distinctions between education system based on your chosen path and program.
+    </p>
+
+  </div>
+
+  <!-- bendera -->
+   <div class="flex gap-3 mt-5">
+    <div class="px-4 py-2 bg-white shadow rounded-full text-sm flex items-center gap-2">
+      <img src="ing.png" class="w-6 h-6 rounded-full"/>
+      <span>Inggris</span>
+    </div>
+
+    <div class="flex items-center gap-2 px-4 py-2 bg-white rounded-full shadow text-sm">
+        <img src="br.png" class="w-6 h-6 rounded-full" />
+        <span>British</span>
+    </div>
+
+    <div class="flex items-center gap-2 px-4 py-2 bg-white shadow rounded-full border text-sm">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0T5gfHoCu6xmagOD_S-UUk77e8Vreo_ue4w&s" class="w-6 h-6 rounded-full" />
+        <span>German</span>
+    </div>
+</div>
+
+  <!-- Image + Text -->
+  <div class="grid md:grid-cols-2 gap-10 mb-12 mt-12">
+    <img src="https://voca-land.sgp1.cdn.digitaloceanspaces.com/0/1757659602899/78269e4e.jpg"
+         class="w-full h-96 rounded-xl shadow object-cover">
+    
+    <div class="flex items-center">
+    <p class="text-gray-700 leading-relaxed">
+      The education system in United Kingdom encompasses various stagess, beginning woth early years
+      education for children aged three or four. Primary education spans seven years. Understanding difference educational system is vital before a playing to our institution, 
+      as many perspektif student have studied difference curricula. it is recommended to explore 
+      the distinctions between education system based on your chosen path and program.
+    </p>
+    </div>
+  </div>
+
+  <!-- Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+      <h3 class="font-semibold mb-2 flex items-center gap-2">Early years education</h3>
+      <p class="text-gray-700 text-sm leading-relaxed">
+        primary education in England start at the age of four or five and last for seven years. 
+        the primary school curriculum focus on the core subject of English mathematics, and science, 
+        as wall es social study, art and music
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+      <h3 class="font-semibold mb-2 flex items-center gap-2">Primary education</h3>
+      <p class="text-gray-700 text-sm leading-relaxed">
+        primary education in England start at the age of four or five and last for seven years. 
+        the primary school curriculum focus on the core subject of English mathematics, and science, 
+        as wall es social study, art and music
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+      <h3 class="font-semibold mb-2 flex items-center gap-2">Pathways to Higher Education</h3>
+      <p class="text-gray-700 text-sm leading-relaxed">
+        primary education in England start at the age of four or five and last for seven years. 
+        the primary school curriculum focus on the core subject of English mathematics, and science, 
+        as wall es social study, art and music
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+      <h3 class="font-semibold mb-2 flex items-center gap-2">Further Education</h3>
+      <p class="text-gray-700 text-sm leading-relaxed">
+        After completing secondary education, student have the option of pursuing further education, 
+        which can include vocational our technical education, a level akademi cualification, 
+        or apprenticeships
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition-all duration-200">
+      <h3 class="font-semibold mb-2 flex items-center gap-2">Higher Education</h3>
+      <p class="text-gray-700 text-sm leading-relaxed">
+        After completing secondary education, student have the option of pursuing further education, 
+        which can include vocational our technical education, a level akademi cualification, 
+        or apprenticeships
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="container mx-auto px-4 py-16">
+
+  <!-- TAB BUTTON -->
+  <div class="flex justify-center mb-8">
+    <div class="flex gap-3 bg-gray-100 px-4 py-2 rounded-full">
+      <button class="flex items-center gap-2 px-4 py-1 text-sm bg-white text-gray-700 rounded-full shadow hover:shadow-xl">
+        <img src="https://via.placeholder.com/24" alt="IBTE" class="w-6 h-6 rounded-full">
+        IBTE Dubai
+      </button>
+
+      <button class="px-4 py-1 text-sm bg-white text-gray-700 rounded-full shadow hover:shadow-xl">British Education</button>
+      <button class="px-4 py-1 text-sm bg-white text-gray-700 rounded-full shadow hover:shadow-xl">French Education</button>
+      <button class="px-4 py-1 text-sm bg-white text-gray-700 rounded-full shadow hover:shadow-xl">German Education</button>
+    </div>
+  </div>
+
+  <!-- TITLE -->
+  <h2 class="text-3xl font-bold text-center">Benefits of Studying in Dubai</h2>
+  <p class="text-center text-gray-600 max-w-2xl mx-auto mt-2 mb-12">
+    Discover the advantages of studying in Dubai with IBTE, unlocking a world of 
+    opportunities for your education and future success 
+  </p>
+
+  <!-- CARD GRID -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+    <!-- Card 1 -->
+    <div class="bg-white rounded-2xl shadow hover:shadow-xl transition p-4">
+      <img src="https://images.ctfassets.net/szez98lehkfm/5eav6BbVoPvL0AYhXrUVMf/53ec439e8d6e2c994c2f1f3a9498b95e/MyIC_Inline_47726"
+           class="rounded-xl mb-4 h-56 w-full object-cover" />
+      <h3 class="text-xl font-semibold mb-2">Visa Access</h3>
+      <p class="text-gray-600 text-sm mb-4">
+        Studying in Dubai opens doors to global opportunities, with easy visa processes and pathways to study abroad or transfer to partner universities worldwide.
+      </p>
+      <button class="text-sm font-semibold flex items-center gap-1">
+        Learn More 
+      </button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white rounded-2xl shadow hover:shadow-xl transition p-4">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1jsH2I50_dOVfWpeQuY8sCP2bjQLyjhONmw&s"
+           class="rounded-xl mb-4 h-56 w-full object-cover" />
+      <h3 class="text-xl font-semibold mb-2">Affordability</h3>
+      <p class="text-gray-600 text-sm mb-4">
+        Dubai offers affordable education and a lower cost of living, letting students study in a vibrant, world-class city without the high expenses.
+      </p>
+      <button class="text-sm font-semibold flex items-center gap-1">
+        Learn More 
+      </button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white rounded-2xl shadow hover:shadow-xl transition p-4">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrk0-cYufaY215pfENxoh6Bfu_AGma5Qw-mQ&s"
+           class="rounded-xl mb-4 h-56 w-full object-cover" />
+      <h3 class="text-xl font-semibold mb-2">The Hub</h3>
+      <p class="text-gray-600 text-sm mb-4">
+        Dubai's diverse, multicultural environment offers students a unique and enriching global learning experience.
+      </p>
+      <button class="text-sm font-semibold flex items-center gap-1">
+        Learn More
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Load More Button -->
+  <div class="flex justify-center mt-10">
+    <button class="px-6 py-2 bg-white border rounded-full shadow hover:shadow-lg transition text-sm">
+      Load More
+    </button>
+  </div>
+
+</section>
+
+</body>
+
+<body class="bg-gray-100">
+
+    <!-- SECTION WRAPPER -->
+    <section class="max-w-6xl mx-auto px-6 py-20">
+
+        <!-- Title -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-sm font-medium bg-gray-200 px-4 py-1 rounded-full">
+                Our Dedicated Support Is At Your Service.
+            </span>
+
+            <h2 class="text-4xl font-bold text-gray-800 mt-6">Need help?</h2>
+
+            <p class="text-gray-500 mt-4 text-sm leading-relaxed">
+                Our friendly team is ready to assist you and provide answers to any inquiries.
+                For quick assistance, check our FAQ section for commonly asked questions.
+                To explore becoming a student, visit our Admission page. 
+                To learn more about tuition fees, refer to our Tuition Fees.
+            </p>
+        </div>
+
+        <!-- GRID CONTENT -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+
+            <!-- Left Text -->
+            <div>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-6">
+                    Still have questions?
+                </h3>
+
+                <p class="text-gray-500 mb-8 text-sm">
+                    Chat with our friendly team for personalized assistance. We're here to support
+                    you every step of the way.
+                </p>
+
+                <!-- Contact Item -->
+                <div class="space-y-6">
+
+                    <!-- Phone -->
+                    <div class="flex gap-4 cursor-pointer">
+                        <div class="bg-blue-600 text-white p-4 rounded-xl text-xl">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">
+                                Call us at: +971 4 557 8860
+                            </h4>
+                            <p class="text-gray-500 text-sm">
+                                We're available Everyday from 10am–6pm (Dubai local time)
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="flex gap-4 cursor-pointer">
+                        <div class="bg-blue-600 text-white p-4 rounded-xl text-xl">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">
+                                Email Us: help@ibte.me
+                            </h4>
+                            <p class="text-gray-500 text-sm">
+                                Our team usually replies within 24 hours
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Live Chat -->
+                    <div class="flex gap-4 cursor-pointer">
+                        <div class="bg-blue-600 text-white p-4 rounded-xl text-xl">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">
+                                Chat with us on Live Chat Email
+                            </h4>
+                            <p class="text-gray-500 text-sm">
+                                Live chat support is available with limited availability based on agent hours.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Call Back -->
+                    <div class="flex gap-4 cursor-pointer">
+                        <div class="bg-blue-600 text-white p-4 rounded-xl text-xl">
+                            <i class="fa-solid fa-arrow-rotate-left"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">
+                                Request a Call Back by Logging a Message
+                            </h4>
+                            <p class="text-gray-500 text-sm">
+                                Provide the information below and our team will call you soon.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Right Image -->
+            <div class="flex justify-center">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.ndDmFFY2Q4mE4j9Wb7Uu0wHaEm?pid=Api&P=0&h=180"
+                     alt="Support Team"
+                     class="rounded-3xl w-full max-w-md object-cover shadow-lg">
+            </div>
+
+        </div>
+    </section>
+
+<body class="bg-gray-200">
+
+        <!-- FOOTER -->
+        <footer class="bg-[#0D0D0D] text-gray-300 pt-16 pb-14 px-6 md:px-10 rounded-b-[45px]">
+
+            <!-- Newsletter -->
+            <div class="text-center max-w-2xl mx-auto pb-12 border-b border-gray-700">
+
+                <h2 class="text-2xl md:text-3xl font-semibold text-white leading-snug mb-4">
+                    Planning to enroll soon or<br>later? Stay connected with us!
+                </h2>
+
+                <p class="text-gray-400 mb-8 text-sm md:text-base">
+                    Sign up for our newsletter to stay updated on our programs, special offers,
+                    expansion plans, and the latest news and events.
+                </p>
+
+                <!-- RESPONSIVE FORM -->
+                <div class="flex flex-col md:flex-row justify-center gap-3 md:gap-4">
+                    <input type="email" placeholder="Enter your email"
+                        class="px-4 py-2 rounded-md bg-[#1A1A1A] text-gray-300 
+                               border border-gray-700 w-full md:w-64 focus:outline-none">
+
+                    <button class="px-5 py-2 bg-white hover:bg-gray-200
+                                   text-black rounded-md font-medium w-full md:w-auto">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+
+            <!-- Footer Main -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mt-14">
+
+                <!-- Column 1 -->
+                <div>
+                    <div class="text-white text-2xl font-bold mb-5">IBTE</div>
+
+                    <p class="text-gray-400 text-sm mb-2">Now in London – Dubai</p>
+                    <p class="text-gray-400 text-sm mb-2">Upcoming: Riyadh – Baku – Abuja – Taipei</p>
+                    <p class="text-gray-400 text-sm mb-6">help@ibte.me · +9714 557 8860</p>
+
+                    <div class="flex gap-4 text-white text-lg">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                        <i class="fa-brands fa-x-twitter"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                </div>
+
+                <!-- ABOUT -->
+                <div>
+                    <h3 class="text-white font-semibold mb-5">ABOUT</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li class="hover:underline">About Us</li>
+                        <li class="hover:underline">Our Teachers</li>
+                        <li class="hover:underline">Partners</li>
+                        <li class="hover:underline">About Dubai</li>
+                    </ul>
+                </div>
+
+                <!-- STUDY -->
+                <div>
+                    <h3 class="text-white font-semibold mb-5">STUDY WITH IBTE</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li class="hover:underline">Study with IRTE</li>
+                        <li class="hover:underline">Programs</li>
+                        <li class="hover:underline">Tuition Fees</li>
+                        <li class="hover:underline">Admissions</li>
+                        <li class="hover:underline">Visas and Insurance</li>
+                        <li class="hover:underline">Student Path</li>
+                        <li class="hover:underline">Academic Calendar</li>
+                        <li class="hover:underline">IBTE Campus</li>
+                    </ul>
+                </div>
+
+                <!-- OTHERS -->
+                <div>
+                    <h3 class="text-white font-semibold mb-5">OTHERS</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li class="hover:underline">FAQs</li>
+                        <li class="hover:underline">News and events</li>
+                        <li class="hover:underline">Contact Us</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="text-center text-gray-500 text-sm mt-16">
+                © IBTE.2025. Redesigned by Opndoo
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script>
+    document.getElementById("menuBtn").addEventListener("click", () => {
+    document.getElementById("mobileMenu").classList.toggle("hidden");
+    });
+</script>
+  
+</body>
+
+</html>
